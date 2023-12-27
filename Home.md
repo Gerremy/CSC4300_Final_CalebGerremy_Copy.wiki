@@ -4,7 +4,7 @@
 1. Team Members: Gerremy Ferguson and Caleb Magoola
 2. Date Completed: December 6th, 2023
 3. Time Spent: 30 Hours combined
-4. URL: https://csc4300-fa2023.github.io/final-CalebGerremy/final.html
+4. URL: https://gerremy.github.io/CSC4300_Final_CalebGerremy_Copy/final.html
 
 ## Movie Description
 The title of our movie is _The Leap of Faith_. The narrative of the movie is an homage to Miles Morales, a Marvel superhero with similar superpowers to Spiderman (Peter Parker). While this concept has appeared in a variety of comics, story lines, and even other game franchises (i.e. Assassin's Creed), it is a very well-known aspect of this character's life and development. Essentially, Miles takes his leap of faith off of a tall skyscraper because despite his troubles understanding his new superpowers and losing his support system, he's determined to take control of his own destiny and future as a premier NYC hero.
